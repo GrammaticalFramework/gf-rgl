@@ -7,4 +7,5 @@ concrete LangPol of Lang =
   LexiconPol, 
   ConstructionPol,
   DocumentationPol --# notpresent
+  ,MarkupPol
   ** { flags  startcat = Phr ; unlexer = text ; lexer = text; } ;
