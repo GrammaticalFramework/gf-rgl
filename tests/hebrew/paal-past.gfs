@@ -1,0 +1,7 @@
+i -retain -path=src/hebrew:src/abstract:src/common:src/prelude src/hebrew/ParadigmsHeb.gf
+cc -one (mkVPaal "כתב").s ! ResHeb.Perf ! (ResHeb.Vp2Sg ResHeb.Masc)
+cc -one (mkVPaal "סגר").s ! ResHeb.Perf ! (ResHeb.Vp2Sg ResHeb.Masc)
+cc -one (mkVPaal "כתב").s ! ResHeb.Perf ! (ResHeb.Vp2Sg ResHeb.Fem)
+cc -one (mkVPaal "כתב").s ! ResHeb.Perf ! ResHeb.Vp1Sg
+cc -one (mkVPaal "כתב").s ! ResHeb.Perf ! (ResHeb.Vp2Pl ResHeb.Masc)
+cc -one (mkVPaal "כתב").s ! ResHeb.Perf ! (ResHeb.Vp3Sg ResHeb.Fem)
