@@ -6,7 +6,7 @@ oper
 
 C1aC2aC3ti = {C1 ="" ; C1C2=""; C2C3 =""; C3="תי"};
 C1aC2aC3nu = { C1 = "" ; C1C2=""; C2C3 =""; C3="נו"};
-C1aC2aC3ta = { C1 = "" ; C1C2=""; C2C3 =""; C3="תה"}; 
+C1aC2aC3ta = C1aC2aC3t ;
 C1aC2aC3t = { C1 = "" ; C1C2=""; C2C3 =""; C3="ת"}; 
 C1aC2aC3tem = { C1 = "" ; C1C2=""; C2C3 =""; C3="תם"}; 
 C1aC2aC3ten = { C1 = "" ; C1C2=""; C2C3 =""; C3="תן"}; 
