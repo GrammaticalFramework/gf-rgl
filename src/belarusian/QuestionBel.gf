@@ -23,8 +23,8 @@ lin
     a = {g=cn.g; n=idet.n; p=P3}
   } ;
   IdetIP idet = {
-    s = \\c => idet.s ! c ! Masc ;
-    a = {g=Masc; n=idet.n; p=P3}
+    s = \\c => idet.s ! c ! Neuter ;
+    a = {g=Neuter; n=idet.n; p=P3}
   } ;
   AdvIP ip adv = {
     s = \\c => ip.s ! c ++ adv.s ;

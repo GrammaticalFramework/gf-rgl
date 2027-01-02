@@ -7,7 +7,7 @@ concrete QuestionMkd of Question = CatMkd ** open Prelude,ResMkd in {
         s = idet.s ! cn.g ++ cn.s ! Indef ! idet.n;
         g = genNum cn.g idet.n
       } ;
-  lin IdetIP idet = {s = idet.s ! Masc; g = genNum Masc idet.n} ;
+  lin IdetIP idet = {s = idet.s ! Neuter; g = genNum Neuter idet.n} ;
   lin IdetQuant i n = {
         s = \\g => i.s ! GSg Masc ++ n.s;
         n = Sg

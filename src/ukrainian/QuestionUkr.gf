@@ -24,8 +24,8 @@ lin
     p = P3
   } ;
   IdetIP idet = {
-    s = \\c => idet.s ! c ! Masc ;
-    g = Masc ;
+    s = \\c => idet.s ! c ! Neuter ;
+    g = Neuter ;
     n = idet.n ;
     p = P3
   } ;
